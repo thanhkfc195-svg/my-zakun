@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "identifier": "com.thanhkfc195.zakun",
+  "name": "My Zakun",
+  "packages": [
+    {
+      "identifier": "bypass",
+      "kind": "patch",
+      "name": "Bypass",
+      "version": "1.0.0",
+      "download": "packages/bypass.3105",
+      "sha256": "db2878b8a6d1b71d6ab135cfc5ce6d722b3774a5c518b784ea44decc75baa8db",
+      "supportedOS": [{ "minimum": "15.0", "maximum": "27.0" }]
+    }
+  ]
+}
