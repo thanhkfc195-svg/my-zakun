@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "identifier": "com.zakun.repo",
+  "name": "Zakun",
+  "description": "Kho patch của Zakun cho 3105",
+  "packages": [
+    {
+      "identifier": "bypass",
+      "kind": "patch",
+      "name": "Bypass",
+      "author": "Zakun",
+      "version": "1.0.0",
+      "summary": "Patch của Zakun",
+      "download": "https://raw.githubusercontent.com/thanhkfc195-svg/my-zakun/main/bypass.3105",
+      "sha256": "db2878b8a6d1b71d6ab135cfc5ce6d722b3774a5c518b784ea44decc75baa8db",
+      "size": 47863,
+      "supportedOS": [
+        { "minimum": "17.0", "maximum": "18.7.1" }
+      ]
+    }
+  ]
+}
