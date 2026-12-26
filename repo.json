@@ -1,15 +1,54 @@
 {
   "schemaVersion": 1,
-  "identifier": "com.thanhkfc195.zakun",
-  "name": "My Zakun",
+  "identifier": "zakunFF",
+  "name": " Zakun",
+  "description": "🇻🇳 Kho gói của Zakun\n🇬🇧 Source by Zakun",
+  "icon": "assets/icon.png",
   "packages": [
     {
       "identifier": "bypass",
       "kind": "patch",
       "name": "Bypass",
+      "author": "Zakun",
+      "version": "1.0.0",
+      "summary": "𝑴𝒖𝒂 𝒅𝒐̂̀ 𝒏𝒈𝒐𝒏 & 𝒂𝒏𝒕𝒊𝒃𝒂𝒏 𝒊𝒃
+𝒁𝒂𝒍𝒐 𝟎𝟓𝟓𝟗𝟑𝟕𝟔𝟎𝟖𝟔
+𝑻𝒆𝒍𝒆 @𝒋𝒆𝒓𝒓𝒚𝟏𝟗_𝟎𝟓",
+      "description": "✨ 40% uot ra áp dụng patch:\n• Vào Sảnh Khôi Phục File Gốc\n• Ý thứ hai",
+      "category": "Customization",
+      "tags": ["Application"],
+      "icon": "assets/icon.png",
+      "banner": "assets/banner.png",
+      "screenshots": ["assets/anh1.png", "assets/anh2.png"],
+      "download": "packages/bypass.3105",
+      "sha256": "db2878b8a6d1b71d6ab135cfc5ce6d722b3774a5c518b784ea44decc75baa8db",
+      "supportedOS": [{ "minimum": "15.0", "maximum": "27.0" }],
+      "featured": true
+    },
+    {
+      "identifier": "goi2",
+      "kind": "patch",
+      "name": "Gói số 2 (mẫu)",
       "author": "thanhkfc195",
       "version": "1.0.0",
-      "summary": "Gói patch bypass",
+      "summary": "Gói mẫu cho mục Game",
+      "category": "Game",
+      "tags": ["Application"],
+      "icon": "assets/icon.png",
+      "download": "packages/bypass.3105",
+      "sha256": "db2878b8a6d1b71d6ab135cfc5ce6d722b3774a5c518b784ea44decc75baa8db",
+      "supportedOS": [{ "minimum": "15.0", "maximum": "27.0" }]
+    },
+    {
+      "identifier": "goi3",
+      "kind": "patch",
+      "name": "Gói số 3 (mẫu)",
+      "author": "thanhkfc195",
+      "version": "1.0.0",
+      "summary": "Gói mẫu cho mục Photography",
+      "category": "Photography",
+      "tags": ["Application"],
+      "icon": "assets/icon.png",
       "download": "packages/bypass.3105",
       "sha256": "db2878b8a6d1b71d6ab135cfc5ce6d722b3774a5c518b784ea44decc75baa8db",
       "supportedOS": [{ "minimum": "15.0", "maximum": "27.0" }]
