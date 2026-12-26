@@ -7,7 +7,9 @@
       "identifier": "bypass",
       "kind": "patch",
       "name": "Bypass",
+      "author": "thanhkfc195",
       "version": "1.0.0",
+      "summary": "Gói patch bypass",
       "download": "packages/bypass.3105",
       "sha256": "db2878b8a6d1b71d6ab135cfc5ce6d722b3774a5c518b784ea44decc75baa8db",
       "supportedOS": [{ "minimum": "15.0", "maximum": "27.0" }]
