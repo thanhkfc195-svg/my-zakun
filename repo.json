@@ -13,8 +13,8 @@
       "summary": "Patch Zakun phiên bản 1.0",
       "description": "𝑴𝒖𝒂 𝒅𝒐̂̀ 𝒏𝒈𝒐𝒏 & 𝒂𝒏𝒕𝒊𝒃𝒂𝒏 𝒊𝒃\n𝒁𝒂𝒍𝒐 𝟎𝟓𝟓𝟗𝟑𝟕𝟔𝟎𝟖𝟔\n𝑻𝒆𝒍𝒆 @𝒋𝒆𝒓𝒓𝒚𝟏𝟗_𝟎𝟓",
       "download": "packages/Aimlock.3105",
-      "sha256": "617e75ae3c168bca0033a05c1c6697413d8084a75caac2f8de97de2183666cd8",
-      "size": 48005,
+      "sha256": "a068b6dd21ec00911e261372ca4811062435a6c2b2c4c55766f84910fc64bb1e",
+      "size": 48059,
       "supportedOS": [
         { "minimum": "15.0", "maximum": "27.0" }
       ],
