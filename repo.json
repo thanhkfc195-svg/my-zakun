@@ -17,7 +17,8 @@
       "size": 44759,
       "supportedOS": [
         { "minimum": "15.0", "maximum": "27.0" }
-      ]
+      ],
+      "password": "zakun"
     }
   ]
 }
