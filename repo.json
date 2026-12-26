@@ -1,14 +1,21 @@
 {
-  "identifier": "share",
-  "kind": "patch",
-  "name": "Share",
-  "author": "Zakun",
-  "version": "1.0.0",
-  "summary": "Mô tả ngắn",
-  "download": "packages/Share.3105",
-  "sha256": "e2797524c08e3c744c9fef6eb774377bbbddb90f03f02d2266cd7ad4779cee7f",
-  "size": 44759,
-  "supportedOS": [
-    { "minimum": "15.0", "maximum": "27.0" }
+  "schemaVersion": 1,
+  "identifier": "com.mod.zakun",
+  "name": "Zakun",
+  "packages": [
+    {
+      "identifier": "share",
+      "kind": "patch",
+      "name": "Share",
+      "author": "Zakun",
+      "version": "1.0.0",
+      "summary": "Mô tả ngắn",
+      "download": "packages/Share.3105",
+      "sha256": "e2797524c08e3c744c9fef6eb774377bbbddb90f03f02d2266cd7ad4779cee7f",
+      "size": 44759,
+      "supportedOS": [
+        { "minimum": "15.0", "maximum": "27.0" }
+      ]
+    }
   ]
 }
