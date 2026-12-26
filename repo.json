@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "identifier": "com.mod.zakun",
   "name": "Zakun",
-  "icon": "assets/IMG_0158.png",
+  "icon": "assets/IMG_1010.png",
   "packages": [
     {
       "identifier": "share",
